@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,6 +6,13 @@
 <title>needy.cc</title>
 
 <style>
+@font-face {
+  font-family: "SetoFont";
+  src: url("./SetoFont%20Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -14,132 +20,112 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background: #242424 url("background.png") center center / cover fixed;
-  color: #dedede;
-  font-family: Georgia, serif;
+  padding: 35px 15px;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 35px 15px;
+  background-color: #242424;
+  background-image: url("./background.png");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #eeeeee;
+  font-family: "SetoFont", sans-serif;
 }
 
 .profile {
   width: 100%;
   max-width: 540px;
-  min-height: 440px;
-  background: rgba(38, 38, 38, 0.96);
-  border: 1px solid #101010;
-  border-radius: 15px;
-  padding: 35px 28px;
+  padding: 28px 22px;
   text-align: center;
-  position: relative;
+  background: rgba(38, 38, 38, 0.96);
+  border: 1px solid #171717;
+  border-radius: 15px;
 }
 
-.pfp {
+.profile-picture {
   width: 145px;
   height: 145px;
-  margin: 0 auto 15px;
-  overflow: hidden;
+  margin: 0 auto 18px;
+  background-image: url("./pfp.jpg");
+  background-size: cover;
+  background-position: center;
   clip-path: polygon(
-    50% 95%,
-    8% 58%,
-    2% 39%,
-    5% 20%,
-    20% 7%,
-    36% 7%,
-    50% 22%,
-    64% 7%,
-    80% 7%,
-    95% 20%,
-    98% 39%,
-    92% 58%
+    50% 92%,
+    12% 55%,
+    5% 43%,
+    5% 27%,
+    14% 12%,
+    29% 8%,
+    50% 25%,
+    71% 8%,
+    86% 12%,
+    95% 27%,
+    95% 43%,
+    88% 55%
   );
 }
 
-.pfp img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
 .name {
+  margin: 0;
   font-size: 27px;
-  margin: 8px 0 5px;
   font-weight: normal;
 }
 
 .handle {
-  font-size: 13px;
-  color: #a9a9a9;
-  margin-bottom: 22px;
+  margin-top: 7px;
+  font-size: 15px;
+  color: #c8c8c8;
 }
 
-.decor {
-  font-size: 17px;
-  letter-spacing: 7px;
-  margin: 18px 0;
+.decoration {
+  margin: 17px 0;
+  letter-spacing: 5px;
+  font-size: 14px;
 }
 
 .status {
-  font-size: 14px;
-  margin: 20px 0;
-  color: #c9c9c9;
+  margin: 0 auto 20px;
+  font-size: 15px;
+  line-height: 1.7;
 }
 
 .socials {
   display: flex;
   justify-content: center;
-  gap: 13px;
-  margin: 25px 0;
+  gap: 12px;
+  margin: 20px 0;
 }
 
 .socials a {
-  width: 34px;
-  height: 34px;
+  width: 32px;
+  height: 32px;
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid #777;
   border-radius: 50%;
-  color: #dedede;
+  background: #303030;
+  color: #eeeeee;
   text-decoration: none;
-  font-size: 13px;
-  transition: 0.2s;
+  font-size: 14px;
 }
 
-.socials a:hover {
-  background: #dedede;
-  color: #222;
-}
-
-.message {
+.mail {
   display: inline-block;
-  color: #dedede;
-  text-decoration: none;
-  border: 1px solid #777;
-  border-radius: 30px;
-  padding: 8px 19px;
-  font-size: 12px;
   margin-top: 10px;
-}
-
-.message:hover {
-  background: #dedede;
-  color: #222;
+  color: #eeeeee;
+  text-decoration: none;
+  font-size: 14px;
 }
 
 @media (max-width: 480px) {
   .profile {
-    padding: 30px 18px;
+    padding: 24px 16px;
   }
 
-  .pfp {
-    width: 125px;
-    height: 125px;
-  }
-
-  .name {
-    font-size: 24px;
+  .profile-picture {
+    width: 130px;
+    height: 130px;
   }
 }
 </style>
@@ -149,15 +135,13 @@ body {
 
 <main class="profile">
 
-  <div class="pfp">
-    <img src="pfp.jpg" alt="Profile picture">
-  </div>
+  <div class="profile-picture"></div>
 
   <h1 class="name">(♡ - . -)</h1>
 
-  <div class="handle">@choker</div>
+  <div class="handle">@pet</div>
 
-  <div class="decor">♡ · · · ♡</div>
+  <div class="decoration">♡ · · · ♡</div>
 
   <p class="status">just a little daydreamer ♡</p>
 
@@ -168,9 +152,7 @@ body {
     <a href="#" aria-label="Other">♡</a>
   </div>
 
-  <a class="message" href="mailto:">
-    ✉ say somethin..
-  </a>
+  <a class="mail" href="mailto:">✉ say somethin..</a>
 
 </main>
 

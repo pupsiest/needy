@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,13 +18,14 @@
   box-sizing: border-box;
 }
 
+html {
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
-  padding: 35px 15px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
   background-color: #242424;
   background-image: url("./background.png");
   background-position: center;
@@ -31,6 +33,89 @@ body {
   background-attachment: fixed;
   color: #eeeeee;
   font-family: "SetoFont", sans-serif;
+}
+
+/* ENTRANCE SCREEN */
+
+.entrance {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("./background.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  transition:
+    transform 0.85s ease,
+    opacity 0.85s ease,
+    visibility 0.85s ease;
+  touch-action: pan-y;
+  cursor: pointer;
+}
+
+.entrance-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transform: translateY(-5px);
+  pointer-events: none;
+}
+
+.entrance-name {
+  margin: 0;
+  font-size: clamp(30px, 7vw, 45px);
+  font-weight: normal;
+  color: #eeeeee;
+}
+
+.entrance-instruction {
+  margin-top: 12px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #eeeeee;
+  opacity: 0.85;
+}
+
+.entrance-arrow {
+  margin-top: 15px;
+  font-size: 19px;
+  animation: float-up 1.7s ease-in-out infinite;
+  color: #eeeeee;
+}
+
+@keyframes float-up {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.65;
+  }
+
+  50% {
+    transform: translateY(-7px);
+    opacity: 1;
+  }
+}
+
+/* ENTRANCE EXIT ANIMATION */
+
+.entrance.leaving {
+  transform: translateY(-100%);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* MAIN PROFILE */
+
+.profile-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 15px;
 }
 
 .profile {
@@ -133,28 +218,91 @@ body {
 
 <body>
 
-<main class="profile">
+<!-- ENTRANCE SCREEN -->
 
-  <div class="profile-picture"></div>
+<div class="entrance" id="entrance" role="button"
+     tabindex="0" aria-label="Swipe up or click to enter">
 
-  <h1 class="name">(♡ - . -)</h1>
+  <div class="entrance-content">
 
-  <div class="handle">@pet</div>
+    <h1 class="entrance-name">(♡ - . -)</h1>
 
-  <div class="decoration">♡ · · · ♡</div>
+    <div class="entrance-instruction">
+      swipe up to enter
+    </div>
 
-  <p class="status">just a little daydreamer ♡</p>
+    <div class="entrance-arrow">⌃</div>
 
-  <div class="socials">
-    <a href="#" aria-label="Pinterest">P</a>
-    <a href="#" aria-label="Roblox">R</a>
-    <a href="#" aria-label="Instagram">I</a>
-    <a href="#" aria-label="Other">♡</a>
   </div>
+</div>
 
-  <a class="mail" href="mailto:">✉ say somethin..</a>
+<!-- MAIN PROFILE PAGE -->
+
+<main class="profile-page">
+
+  <section class="profile">
+
+    <div class="profile-picture"></div>
+
+    <h1 class="name">(♡ - . -)</h1>
+
+    <div class="handle">@pet</div>
+
+    <div class="decoration">♡ · · · ♡</div>
+
+    <p class="status">just a little daydreamer ♡</p>
+
+    <div class="socials">
+      <a href="#" aria-label="Pinterest">P</a>
+      <a href="#" aria-label="Roblox">R</a>
+      <a href="#" aria-label="Instagram">I</a>
+      <a href="#" aria-label="Other">♡</a>
+    </div>
+
+    <a class="mail" href="mailto:">✉ say somethin..</a>
+
+  </section>
 
 </main>
+
+<script>
+const entrance = document.getElementById("entrance");
+
+let startY = 0;
+let entered = false;
+
+function enterWebsite() {
+  if (entered) return;
+
+  entered = true;
+  entrance.classList.add("leaving");
+
+  setTimeout(() => {
+    entrance.remove();
+  }, 900);
+}
+
+entrance.addEventListener("pointerdown", (event) => {
+  startY = event.clientY;
+});
+
+entrance.addEventListener("pointerup", (event) => {
+  const distance = startY - event.clientY;
+
+  if (distance > 45) {
+    enterWebsite();
+  }
+});
+
+entrance.addEventListener("click", enterWebsite);
+
+entrance.addEventListener("keydown", (event) => {
+  if (event.key === "Enter" || event.key === " ") {
+    event.preventDefault();
+    enterWebsite();
+  }
+});
+</script>
 
 </body>
 </html>

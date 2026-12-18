@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>needy.cc</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #242424 url("background.png") center center / cover fixed;
+  color: #dedede;
+  font-family: Georgia, serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 15px;
+}
+
+.profile {
+  width: 100%;
+  max-width: 540px;
+  min-height: 440px;
+  background: rgba(38, 38, 38, 0.96);
+  border: 1px solid #101010;
+  border-radius: 15px;
+  padding: 35px 28px;
+  text-align: center;
+  position: relative;
+}
+
+.pfp {
+  width: 145px;
+  height: 145px;
+  margin: 0 auto 15px;
+  overflow: hidden;
+  clip-path: polygon(
+    50% 95%,
+    8% 58%,
+    2% 39%,
+    5% 20%,
+    20% 7%,
+    36% 7%,
+    50% 22%,
+    64% 7%,
+    80% 7%,
+    95% 20%,
+    98% 39%,
+    92% 58%
+  );
+}
+
+.pfp img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.name {
+  font-size: 27px;
+  margin: 8px 0 5px;
+  font-weight: normal;
+}
+
+.handle {
+  font-size: 13px;
+  color: #a9a9a9;
+  margin-bottom: 22px;
+}
+
+.decor {
+  font-size: 17px;
+  letter-spacing: 7px;
+  margin: 18px 0;
+}
+
+.status {
+  font-size: 14px;
+  margin: 20px 0;
+  color: #c9c9c9;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 13px;
+  margin: 25px 0;
+}
+
+.socials a {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #777;
+  border-radius: 50%;
+  color: #dedede;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.socials a:hover {
+  background: #dedede;
+  color: #222;
+}
+
+.message {
+  display: inline-block;
+  color: #dedede;
+  text-decoration: none;
+  border: 1px solid #777;
+  border-radius: 30px;
+  padding: 8px 19px;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.message:hover {
+  background: #dedede;
+  color: #222;
+}
+
+@media (max-width: 480px) {
+  .profile {
+    padding: 30px 18px;
+  }
+
+  .pfp {
+    width: 125px;
+    height: 125px;
+  }
+
+  .name {
+    font-size: 24px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="profile">
+
+  <div class="pfp">
+    <img src="pfp.jpg" alt="Profile picture">
+  </div>
+
+  <h1 class="name">(♡ - . -)</h1>
+
+  <div class="handle">@choker</div>
+
+  <div class="decor">♡ · · · ♡</div>
+
+  <p class="status">just a little daydreamer ♡</p>
+
+  <div class="socials">
+    <a href="#" aria-label="Pinterest">P</a>
+    <a href="#" aria-label="Roblox">R</a>
+    <a href="#" aria-label="Instagram">I</a>
+    <a href="#" aria-label="Other">♡</a>
+  </div>
+
+  <a class="message" href="mailto:">
+    ✉ say somethin..
+  </a>
+
+</main>
+
+</body>
+</html>

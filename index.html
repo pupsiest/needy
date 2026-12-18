@@ -26,7 +26,7 @@ html, body {
 body {
   font-family: "SetoFont", sans-serif;
   background: #171515 url("./background.png") center center / cover fixed;
-  color: #eee;
+  color: #000;
   overflow-x: hidden;
 }
 
@@ -47,7 +47,7 @@ body {
 
 .entrance-content {
   text-align: center;
-  color: white;
+  color: #000;
   user-select: none;
 }
 
@@ -116,28 +116,28 @@ main {
 .profile-name {
   font-size: 27px;
   margin: 5px 0;
-  color: #fff;
+  color: #000;
 }
 
 .profile-handle {
   font-size: 14px;
-  color: #c9c3c3;
+  color: #000;
   margin-bottom: 17px;
 }
 
 .profile-decoration {
   font-size: 17px;
-  color: #eee;
+  color: #000;
   margin: 10px 0;
 }
 
 .profile-status {
   font-size: 14px;
-  color: #d0caca;
+  color: #000;
   margin: 15px 0 20px;
 }
 
-/* SMALL OUTLINED PAW BUTTONS */
+/* PAW BUTTONS - OUTLINE ONLY */
 
 .socials {
   display: flex;
@@ -153,24 +153,24 @@ main {
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 50%;
-  background: #eee7e7;
-  color: #211d1d;
-  border: 1px solid #211d1d;
+  background: transparent;
+  color: #000;
+  border: none;
+  border-radius: 0;
+  padding: 0;
   text-decoration: none;
-  transition: transform .2s ease, background .2s ease;
+  transition: transform .2s ease;
 }
 
 .paw-button:hover {
   transform: translateY(-3px);
-  background: white;
 }
 
 .paw-button svg {
-  width: 21px;
-  height: 21px;
+  width: 25px;
+  height: 25px;
   fill: none;
-  stroke: currentColor;
+  stroke: #000;
   stroke-width: 1.6;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -179,7 +179,7 @@ main {
 .mail-link {
   display: inline-block;
   margin-top: 9px;
-  color: #eee;
+  color: #000;
   font-size: 13px;
   text-decoration: none;
 }
@@ -203,8 +203,8 @@ main {
   }
 
   .paw-button svg {
-    width: 19px;
-    height: 19px;
+    width: 23px;
+    height: 23px;
   }
 }
 </style>
@@ -217,7 +217,7 @@ main {
 <div class="entrance" id="entrance">
   <div class="entrance-content">
     <div class="entrance-name">(♡ - . -)</div>
-    <div class="entrance-hint">bratty little princess  .  .  </div>
+    <div class="entrance-hint">bratty little princess  .  .</div>
     <div class="entrance-arrow">⌄</div>
   </div>
 </div>
@@ -269,7 +269,7 @@ main {
     <div class="profile-decoration"></div>
 
     <div class="profile-status">
-      daddy says i look cute with my tights on  ♡
+      i look cute in my favorite tights  ♡
     </div>
 
     <!-- SOCIAL BUTTONS -->
@@ -283,10 +283,18 @@ main {
          rel="noopener noreferrer"
          aria-label="Instagram">
         <svg viewBox="0 0 32 32">
-          <circle cx="8" cy="9" r="3.5"/>
-          <circle cx="16" cy="6" r="3.5"/>
-          <circle cx="24" cy="9" r="3.5"/>
-          <path d="M16 13 C10 13 6 18 7 23 C8 29 24 29 25 23 C26 18 22 13 16 13Z"/>
+          <ellipse cx="7" cy="10" rx="2.5" ry="3.3"/>
+          <ellipse cx="13" cy="6.5" rx="2.5" ry="3.3"/>
+          <ellipse cx="20" cy="6.5" rx="2.5" ry="3.3"/>
+          <ellipse cx="26" cy="10" rx="2.5" ry="3.3"/>
+          <path d="
+            M16 13
+            C12.5 13 10 15.2 8.5 17.5
+            C6.5 20.5 8 24.5 11 25.5
+            C13 26.2 14.5 24.8 16 24.8
+            C17.5 24.8 19 26.2 21 25.5
+            C24 24.5 25.5 20.5 23.5 17.5
+            C22 15.2 19.5 13 16 13Z"/>
         </svg>
       </a>
 
@@ -297,10 +305,18 @@ main {
          rel="noopener noreferrer"
          aria-label="Pinterest">
         <svg viewBox="0 0 32 32">
-          <circle cx="8" cy="9" r="3.5"/>
-          <circle cx="16" cy="6" r="3.5"/>
-          <circle cx="24" cy="9" r="3.5"/>
-          <path d="M16 13 C10 13 6 18 7 23 C8 29 24 29 25 23 C26 18 22 13 16 13Z"/>
+          <ellipse cx="7" cy="10" rx="2.5" ry="3.3"/>
+          <ellipse cx="13" cy="6.5" rx="2.5" ry="3.3"/>
+          <ellipse cx="20" cy="6.5" rx="2.5" ry="3.3"/>
+          <ellipse cx="26" cy="10" rx="2.5" ry="3.3"/>
+          <path d="
+            M16 13
+            C12.5 13 10 15.2 8.5 17.5
+            C6.5 20.5 8 24.5 11 25.5
+            C13 26.2 14.5 24.8 16 24.8
+            C17.5 24.8 19 26.2 21 25.5
+            C24 24.5 25.5 20.5 23.5 17.5
+            C22 15.2 19.5 13 16 13Z"/>
         </svg>
       </a>
 
@@ -311,10 +327,18 @@ main {
          rel="noopener noreferrer"
          aria-label="Roblox">
         <svg viewBox="0 0 32 32">
-          <circle cx="8" cy="9" r="3.5"/>
-          <circle cx="16" cy="6" r="3.5"/>
-          <circle cx="24" cy="9" r="3.5"/>
-          <path d="M16 13 C10 13 6 18 7 23 C8 29 24 29 25 23 C26 18 22 13 16 13Z"/>
+          <ellipse cx="7" cy="10" rx="2.5" ry="3.3"/>
+          <ellipse cx="13" cy="6.5" rx="2.5" ry="3.3"/>
+          <ellipse cx="20" cy="6.5" rx="2.5" ry="3.3"/>
+          <ellipse cx="26" cy="10" rx="2.5" ry="3.3"/>
+          <path d="
+            M16 13
+            C12.5 13 10 15.2 8.5 17.5
+            C6.5 20.5 8 24.5 11 25.5
+            C13 26.2 14.5 24.8 16 24.8
+            C17.5 24.8 19 26.2 21 25.5
+            C24 24.5 25.5 20.5 23.5 17.5
+            C22 15.2 19.5 13 16 13Z"/>
         </svg>
       </a>
 
@@ -325,10 +349,18 @@ main {
          rel="noopener noreferrer"
          aria-label="Tumblr">
         <svg viewBox="0 0 32 32">
-          <circle cx="8" cy="9" r="3.5"/>
-          <circle cx="16" cy="6" r="3.5"/>
-          <circle cx="24" cy="9" r="3.5"/>
-          <path d="M16 13 C10 13 6 18 7 23 C8 29 24 29 25 23 C26 18 22 13 16 13Z"/>
+          <ellipse cx="7" cy="10" rx="2.5" ry="3.3"/>
+          <ellipse cx="13" cy="6.5" rx="2.5" ry="3.3"/>
+          <ellipse cx="20" cy="6.5" rx="2.5" ry="3.3"/>
+          <ellipse cx="26" cy="10" rx="2.5" ry="3.3"/>
+          <path d="
+            M16 13
+            C12.5 13 10 15.2 8.5 17.5
+            C6.5 20.5 8 24.5 11 25.5
+            C13 26.2 14.5 24.8 16 24.8
+            C17.5 24.8 19 26.2 21 25.5
+            C24 24.5 25.5 20.5 23.5 17.5
+            C22 15.2 19.5 13 16 13Z"/>
         </svg>
       </a>
 

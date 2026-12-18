@@ -37,7 +37,6 @@ body {
   inset: 0;
   z-index: 100;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
   background: url("./background.png") center center / cover;
@@ -80,7 +79,7 @@ body {
   pointer-events: none;
 }
 
-/* MAIN PAGE */
+/* MAIN PROFILE */
 
 main {
   min-height: 100vh;
@@ -98,23 +97,20 @@ main {
   background: rgba(30, 28, 28, .94);
   border: 1px solid rgba(0, 0, 0, .8);
   border-radius: 25px;
-  box-shadow: 0 8px 35px rgba(0,0,0,.3);
 }
 
-/* CHUBBY HEART PFP */
+/* EXTRA ROUND CHUBBY HEART */
 
 .pfp {
   width: 175px;
   max-width: 65vw;
   margin: 0 auto 17px;
-  display: block;
 }
 
 .pfp svg {
   display: block;
   width: 100%;
   height: auto;
-  overflow: visible;
 }
 
 .profile-name {
@@ -138,47 +134,51 @@ main {
 .profile-status {
   font-size: 14px;
   color: #d0caca;
-  margin: 15px 0 23px;
+  margin: 15px 0 20px;
 }
 
-/* PAW SOCIAL BUTTONS */
+/* SMALL OUTLINED PAW BUTTONS */
 
 .socials {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 17px;
-  margin: 20px auto 17px;
+  gap: 10px;
+  margin: 17px auto 14px;
 }
 
 .paw-button {
-  width: 48px;
-  height: 48px;
+  width: 34px;
+  height: 34px;
   display: flex;
   align-items: center;
   justify-content: center;
   border-radius: 50%;
   background: #eee7e7;
   color: #211d1d;
-  border: 1px solid #111;
+  border: 1px solid #211d1d;
   text-decoration: none;
   transition: transform .2s ease, background .2s ease;
 }
 
 .paw-button:hover {
-  transform: translateY(-4px);
-  background: #fff;
+  transform: translateY(-3px);
+  background: white;
 }
 
 .paw-button svg {
-  width: 27px;
-  height: 27px;
-  fill: currentColor;
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .mail-link {
   display: inline-block;
-  margin-top: 10px;
+  margin-top: 9px;
   color: #eee;
   font-size: 13px;
   text-decoration: none;
@@ -188,20 +188,23 @@ main {
   opacity: .7;
 }
 
-/* MOBILE */
-
 @media (max-width: 380px) {
   .profile-card {
     padding: 25px 15px 20px;
   }
 
   .socials {
-    gap: 11px;
+    gap: 8px;
   }
 
   .paw-button {
-    width: 44px;
-    height: 44px;
+    width: 31px;
+    height: 31px;
+  }
+
+  .paw-button svg {
+    width: 19px;
+    height: 19px;
   }
 }
 </style>
@@ -214,12 +217,12 @@ main {
 <div class="entrance" id="entrance">
   <div class="entrance-content">
     <div class="entrance-name">(♡ - . -)</div>
-    <div class="entrance-hint">bratty  little  girl  . . </div>
+    <div class="entrance-hint">bratty little princess  .  .  </div>
     <div class="entrance-arrow">⌄</div>
   </div>
 </div>
 
-<!-- HIDDEN MUSIC -->
+<!-- HIDDEN BACKGROUND MUSIC -->
 
 <audio id="backgroundMusic" loop preload="auto">
   <source src="./mp3" type="audio/mpeg">
@@ -230,7 +233,7 @@ main {
 <main>
   <section class="profile-card">
 
-    <!-- HEART PROFILE PICTURE -->
+    <!-- HEART PFP -->
 
     <div class="pfp">
       <svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
@@ -247,6 +250,7 @@ main {
               Z"/>
           </clipPath>
         </defs>
+
         <image
           href="./pfp.jpg"
           x="0"
@@ -262,13 +266,13 @@ main {
     <div class="profile-name">(♡ - . -)</div>
     <div class="profile-handle">@pet</div>
 
-    <div class="profile-decoration">୨୧ ♡ ୨୧</div>
+    <div class="profile-decoration"></div>
 
     <div class="profile-status">
-      daddy says my tights make me look so pretty ♡
+      daddy says i look cute with my tights on  ♡
     </div>
 
-    <!-- SOCIAL LINKS -->
+    <!-- SOCIAL BUTTONS -->
 
     <nav class="socials" aria-label="Social media links">
 
@@ -279,10 +283,10 @@ main {
          rel="noopener noreferrer"
          aria-label="Instagram">
         <svg viewBox="0 0 32 32">
-          <circle cx="8" cy="9" r="4"/>
-          <circle cx="16" cy="6" r="4"/>
-          <circle cx="24" cy="9" r="4"/>
-          <path d="M16 13 C10 13 5 19 7 25 C9 31 23 31 25 25 C27 19 22 13 16 13Z"/>
+          <circle cx="8" cy="9" r="3.5"/>
+          <circle cx="16" cy="6" r="3.5"/>
+          <circle cx="24" cy="9" r="3.5"/>
+          <path d="M16 13 C10 13 6 18 7 23 C8 29 24 29 25 23 C26 18 22 13 16 13Z"/>
         </svg>
       </a>
 
@@ -293,10 +297,10 @@ main {
          rel="noopener noreferrer"
          aria-label="Pinterest">
         <svg viewBox="0 0 32 32">
-          <circle cx="8" cy="9" r="4"/>
-          <circle cx="16" cy="6" r="4"/>
-          <circle cx="24" cy="9" r="4"/>
-          <path d="M16 13 C10 13 5 19 7 25 C9 31 23 31 25 25 C27 19 22 13 16 13Z"/>
+          <circle cx="8" cy="9" r="3.5"/>
+          <circle cx="16" cy="6" r="3.5"/>
+          <circle cx="24" cy="9" r="3.5"/>
+          <path d="M16 13 C10 13 6 18 7 23 C8 29 24 29 25 23 C26 18 22 13 16 13Z"/>
         </svg>
       </a>
 
@@ -307,10 +311,10 @@ main {
          rel="noopener noreferrer"
          aria-label="Roblox">
         <svg viewBox="0 0 32 32">
-          <circle cx="8" cy="9" r="4"/>
-          <circle cx="16" cy="6" r="4"/>
-          <circle cx="24" cy="9" r="4"/>
-          <path d="M16 13 C10 13 5 19 7 25 C9 31 23 31 25 25 C27 19 22 13 16 13Z"/>
+          <circle cx="8" cy="9" r="3.5"/>
+          <circle cx="16" cy="6" r="3.5"/>
+          <circle cx="24" cy="9" r="3.5"/>
+          <path d="M16 13 C10 13 6 18 7 23 C8 29 24 29 25 23 C26 18 22 13 16 13Z"/>
         </svg>
       </a>
 
@@ -321,10 +325,10 @@ main {
          rel="noopener noreferrer"
          aria-label="Tumblr">
         <svg viewBox="0 0 32 32">
-          <circle cx="8" cy="9" r="4"/>
-          <circle cx="16" cy="6" r="4"/>
-          <circle cx="24" cy="9" r="4"/>
-          <path d="M16 13 C10 13 5 19 7 25 C9 31 23 31 25 25 C27 19 22 13 16 13Z"/>
+          <circle cx="8" cy="9" r="3.5"/>
+          <circle cx="16" cy="6" r="3.5"/>
+          <circle cx="24" cy="9" r="3.5"/>
+          <path d="M16 13 C10 13 6 18 7 23 C8 29 24 29 25 23 C26 18 22 13 16 13Z"/>
         </svg>
       </a>
 
@@ -350,21 +354,16 @@ function enterWebsite() {
   entered = true;
   entrance.classList.add("leaving");
 
-  // Start music after the visitor interacts with the entrance.
   music.volume = 0.35;
-  music.play().catch(() => {
-    // Some browsers may block playback.
-  });
+  music.play().catch(() => {});
 
   setTimeout(() => {
     entrance.style.display = "none";
   }, 950);
 }
 
-// Tap or click to enter.
 entrance.addEventListener("click", enterWebsite);
 
-// Swipe up to enter.
 entrance.addEventListener("touchstart", (event) => {
   startY = event.changedTouches[0].clientY;
 }, { passive: true });
@@ -377,7 +376,6 @@ entrance.addEventListener("touchend", (event) => {
   }
 }, { passive: true });
 
-// Mouse swipe support.
 entrance.addEventListener("pointerdown", (event) => {
   startY = event.clientY;
 });
@@ -388,7 +386,6 @@ entrance.addEventListener("pointerup", (event) => {
   }
 });
 
-// Keyboard support.
 document.addEventListener("keydown", (event) => {
   if (!entered && (event.key === "Enter" || event.key === " ")) {
     enterWebsite();
